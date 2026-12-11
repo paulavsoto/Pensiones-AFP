@@ -46,7 +46,8 @@ cd pensiones
 
 # 2. Crear entorno virtual e instalar dependencias
 python -m venv venv
-source venv/bin/activate   # En Windows: venv\Scripts\activate
+source venv/bin/activate   # En Mac/Linux
+# venv\Scripts\activate    # En Windows
 pip install -r requirements.txt
 
 # 3. Correr el pipeline
