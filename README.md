@@ -88,6 +88,8 @@ Los resultados se comparan mediante una tabla `Stargazer` y se evalúan según s
 - La escolaridad tiene un efecto positivo y significativo sobre el monto de la jubilación en todos los modelos.
 - La interacción entre escolaridad y sexo es negativa: a igual nivel educativo, el retorno de la escolaridad sobre el monto de jubilación es menor para las mujeres que para los hombres.
 
+![Gráfico de Brecha de Género](Images/Graphics_4.png)
+
 ## Próximos pasos
 
 - Incorporar variables previsionales adicionales (años de cotización).
