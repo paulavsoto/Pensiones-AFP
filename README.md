@@ -41,8 +41,8 @@ El procesamiento de datos está separado del análisis exploratorio, siguiendo u
 
 ```bash
 # 1. Clonar el repositorio
-git clone <url-del-repositorio>
-cd pensiones
+git clone https://github.com/paulavsoto/Pensiones-AFP.git
+cd Pensiones-AFP
 
 # 2. Crear entorno virtual e instalar dependencias
 python -m venv venv
@@ -100,4 +100,4 @@ Los resultados se comparan mediante una tabla `Stargazer` y se evalúan según s
 
 - Asociación de AFP Chile — https://www.aafp.cl/
 - Superintendencia de Pensiones — https://www.spensiones.cl/
-- Ministerio de Desarrollo Social y Familia, Encuesta CASEN 2022 — https://observatorio.ministeriodesarrollosocial.gob.cl/encuesta-casen-2022# Pensiones-AFP
+- Ministerio de Desarrollo Social y Familia, Encuesta CASEN 2022 — https://observatorio.ministeriodesarrollosocial.gob.cl/encuesta-casen-2022
